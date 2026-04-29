@@ -1,0 +1,5 @@
+# Project Demo Video
+
+Replace this with your YouTube link after recording with OBS Studio.
+
+Video URL: <paste your YouTube link here>
